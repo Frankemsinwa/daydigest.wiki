@@ -27,30 +27,6 @@ It helps users summarize their day, highlight what truly mattered, and reflect �
 
 ---
 
-## 📂 Project Structure
-
-```
-/app
-  /auth
-    /callback
-  /dashboard
-  /signin
-/lib
-  supabase.ts
-  authHelpers.ts
-/components
-  Navbar.tsx
-  SummaryCard.tsx
-/utils
-  formatter.ts
-/public
-  logo.svg
-  icons/
-/styles
-  globals.css
-```
-
----
 
 ## 🔐 Authentication Flow (Supabase)
 
